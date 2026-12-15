@@ -36,7 +36,17 @@
         document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="./assets/index-Bk-5K4Fi.js"></script>
+    <script>
+      if (new URLSearchParams(location.search).get("module") === "punctuation") {
+        try {
+          localStorage.setItem("ms:subject", "russian");
+          history.replaceState(null, "", location.pathname + "#/app/topics#b13");
+        } catch (error) {
+          console.warn("Не удалось открыть блок пунктуации", error);
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-5489831964.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Bx-qV1NP.css">
   </head>
   <body>

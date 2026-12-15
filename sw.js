@@ -1,6 +1,6 @@
 // Офлайн-режим демо-сайта МирСтади: всё нужное хранится на устройстве после первого открытия.
-const CACHE = "mirstudy-demo-5489831964";
-const FILES = ["./", "assets/index-Bk-5K4Fi.js", "assets/index-Bx-qV1NP.css", "favicon.svg", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "index.html", "install.sh", "manifest.webmanifest", "tg-web-app.js"];
+const CACHE = "mirstudy-demo-5489831964-v2";
+const FILES = ["./", "assets/index-5489831964.js", "assets/index-Bx-qV1NP.css", "favicon.svg", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "index.html", "install.sh", "manifest.webmanifest", "tg-web-app.js"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
